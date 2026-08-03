@@ -22,7 +22,7 @@ CREATE TABLE IF NOT EXISTS links (
 cursor.execute(create_table_sql)
 
 links_iniciais = [
-    ('Meu Portfólio de Projetos', 'https://github.com/wmarquesb', 0, 'https://www.google.com/s2/favicons?domain=github.com&sz=64'),
+    ('Meu Portfólio de Projetos', 'https://github.com/wmarquesbdev', 0, 'https://www.google.com/s2/favicons?domain=github.com&sz=64'),
     ('Meu Perfil no LinkedIn', 'https://www.linkedin.com/in/williammarquesb/', 1, 'https://www.google.com/s2/favicons?domain=linkedin.com&sz=64'),
     ('Enviar um E-mail', 'mailto:williammarques.b@outlook.com', 2, 'https://img.icons8.com/material-outlined/50/new-post.png')
 ]
