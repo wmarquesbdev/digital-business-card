@@ -1,15 +1,18 @@
-# ambiente virutal
 venv/
 .venv/
-
-# arquivos de cache do python
 __pycache__/
-*.pyc
-
-# banco de dados local
+*.py[cod]
+.env
+.env.*
+!.env.example
+.pytest_cache/
+.coverage
+htmlcov/
 database.db
+*.db
 *.sqlite3
-
-# arquivos de sistema operacional
+*.log
+.vscode/
+.idea/
 .DS_Store
 Thumbs.db

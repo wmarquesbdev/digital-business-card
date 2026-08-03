@@ -4,6 +4,8 @@
 
 Uma aplicação web Full Stack, construída com Python e Flask, que permite criar uma página de links personalizada, similar ao Linktree. O projeto inclui um painel de administração para gerenciar os links e visualizar a popularidade de cada um através de um gráfico de cliques.
 
+> O painel administrativo desta versão não possui autenticação. Use o projeto apenas localmente até adicionar controle de acesso aos endpoints de edição.
+
 ### Funcionalidades Principais
 
 - **Painel de Administração:** Interface completa para Criar, Ler, Atualizar e Apagar (CRUD) links.
@@ -31,8 +33,8 @@ Cada nova feature, como a geração do QR Code, foi uma oportunidade para aprend
 1.  **Clone o repositório:**
 
     ```bash
-    git clone [https://github.com/wmarquesb/digital-business-card.git](https://github.com/wmarquesb/digital-business-card.git)
-    cd seu-repositorio
+    git clone https://github.com/wmarquesbdev/digital-business-card.git
+    cd digital-business-card
     ```
 
 2.  **Crie e ative um ambiente virtual:**
